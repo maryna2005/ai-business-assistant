@@ -1,0 +1,41 @@
+product_id,product_name,category,unit_price,unit_cost,launch_date,warranty_years,region
+PRD-0001,Compact Desk Lamp,Lighting,19.45,8.8,2025-11-17,3,North America
+PRD-0002,Compact Air Purifier,Home Comfort,58.74,33.81,2025-05-03,3,Europe
+PRD-0003,Classic Kettle,Kitchen Appliances,129.34,67.67,2025-07-23,2,Europe
+PRD-0004,Pro Hair Dryer,Personal Care,47.67,17.77,2025-12-07,2,North America
+PRD-0005,Classic Hair Dryer,Personal Care,133.1,52.37,2023-11-17,3,North America
+PRD-0006,Ultra Space Heater,Home Comfort,71.71,39.46,2025-05-17,1,North America
+PRD-0007,Classic Blender,Kitchen Appliances,215.99,98.44,2025-11-20,2,Europe
+PRD-0008,Pro Space Heater,Home Comfort,196.19,106.28,2025-04-11,2,Asia Pacific
+PRD-0009,Ultra Desk Lamp,Lighting,59.61,27.49,2025-07-15,2,Europe
+PRD-0010,Eco Trimmer,Personal Care,152.03,59.48,2024-08-19,1,North America
+PRD-0011,Smart Desk Lamp,Lighting,76.31,33.76,2024-09-08,1,Asia Pacific
+PRD-0012,Essential Fan,Home Comfort,160.06,77.48,2024-12-19,1,North America
+PRD-0013,Eco Shaver,Personal Care,117.02,47.35,2024-06-03,1,North America
+PRD-0014,Smart Fan,Home Comfort,70.32,40.91,2025-07-22,2,Asia Pacific
+PRD-0015,Essential Floor Lamp,Lighting,47.49,20.31,2025-01-16,3,North America
+PRD-0016,Pro Ceiling Light,Lighting,69.0,29.81,2025-10-29,2,Europe
+PRD-0017,Ultra Toaster,Kitchen Appliances,148.56,68.1,2023-08-24,1,Asia Pacific
+PRD-0018,Ultra Floor Lamp,Lighting,79.59,35.86,2025-05-03,1,Europe
+PRD-0019,Eco Kettle,Kitchen Appliances,160.98,76.24,2024-08-20,2,North America
+PRD-0020,Classic Ceiling Light,Lighting,92.49,37.73,2025-02-09,1,North America
+PRD-0021,Smart Floor Lamp,Lighting,24.64,10.74,2025-09-30,1,Asia Pacific
+PRD-0022,Eco Humidifier,Home Comfort,253.64,143.62,2025-04-07,3,Asia Pacific
+PRD-0023,Ultra Toaster,Kitchen Appliances,181.71,92.73,2023-12-30,3,Europe
+PRD-0024,Smart Floor Lamp,Lighting,33.86,15.93,2025-02-28,3,North America
+PRD-0025,Compact LED Bulb,Lighting,24.16,10.27,2026-04-11,2,North America
+PRD-0026,Eco Blender,Kitchen Appliances,102.62,51.46,2023-10-20,1,Europe
+PRD-0027,Essential Space Heater,Home Comfort,91.89,52.85,2024-01-29,2,Europe
+PRD-0028,Smart LED Bulb,Lighting,73.69,29.55,2024-03-12,2,North America
+PRD-0029,Compact Coffee Maker,Kitchen Appliances,87.03,43.2,2025-06-04,2,Europe
+PRD-0030,Classic Air Fryer,Kitchen Appliances,197.8,108.08,2025-11-26,1,Asia Pacific
+PRD-0031,Classic Desk Lamp,Lighting,96.38,39.01,2025-07-09,2,Europe
+PRD-0032,Smart Fan,Home Comfort,103.53,55.65,2024-04-29,1,Europe
+PRD-0033,Pro Shaver,Personal Care,147.25,56.33,2023-09-22,1,North America
+PRD-0034,Ultra Hair Dryer,Personal Care,48.54,20.89,2024-09-10,1,North America
+PRD-0035,Compact Air Purifier,Home Comfort,184.39,90.34,2023-08-09,1,North America
+PRD-0036,Compact Smart Strip,Lighting,64.09,27.04,2025-10-12,3,North America
+PRD-0037,Eco Floor Lamp,Lighting,63.09,27.82,2024-09-05,2,North America
+PRD-0038,Ultra Electric Toothbrush,Personal Care,53.91,21.93,2023-11-21,2,North America
+PRD-0039,Smart LED Bulb,Lighting,56.66,22.67,2025-04-04,3,Europe
+PRD-0040,Compact Toaster,Kitchen Appliances,244.64,113.66,2024-11-08,1,Europe

@@ -1,0 +1,13 @@
+competitor_id,competitor_name,competitor_product,category,price,warranty_years,quality_rating
+COMP-0001,Primeon,Pro LED Bulb,Lighting,55.36,1,4.9
+COMP-0002,NovaTech,Eco Floor Lamp,Lighting,37.77,2,3.9
+COMP-0003,Brightline,Classic Floor Lamp,Lighting,36.27,3,3.7
+COMP-0004,Vivelux,Pro Blender,Kitchen Appliances,180.24,3,3.1
+COMP-0005,Vivelux,Classic Kettle,Kitchen Appliances,276.86,3,4.5
+COMP-0006,Vivelux,Compact Toaster,Kitchen Appliances,135.01,3,2.7
+COMP-0007,NovaTech,Smart Electric Toothbrush,Personal Care,129.6,2,2.6
+COMP-0008,Primeon,Essential Trimmer,Personal Care,60.84,3,3.0
+COMP-0009,HomeCore,Essential Electric Toothbrush,Personal Care,65.73,3,4.4
+COMP-0010,Brightline,Essential Air Purifier,Home Comfort,258.2,2,4.7
+COMP-0011,Vivelux,Essential Fan,Home Comfort,308.51,3,3.9
+COMP-0012,HomeCore,Eco Fan,Home Comfort,386.32,3,3.3

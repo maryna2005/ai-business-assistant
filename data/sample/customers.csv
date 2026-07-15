@@ -1,0 +1,151 @@
+customer_id,customer_name,customer_segment,country,join_date
+CUST-0001,Customer 0001,Consumer,Australia,2024-11-02
+CUST-0002,Customer 0002,Consumer,Australia,2026-06-28
+CUST-0003,Customer 0003,Consumer,Singapore,2025-12-14
+CUST-0004,Customer 0004,Consumer,Canada,2025-11-20
+CUST-0005,Customer 0005,SMB,Australia,2025-08-30
+CUST-0006,Customer 0006,SMB,Japan,2024-08-11
+CUST-0007,Customer 0007,SMB,Singapore,2023-09-13
+CUST-0008,Customer 0008,Consumer,United States,2024-02-28
+CUST-0009,Customer 0009,Consumer,United States,2024-08-30
+CUST-0010,Customer 0010,Consumer,Singapore,2025-08-18
+CUST-0011,Customer 0011,Consumer,Australia,2024-02-20
+CUST-0012,Customer 0012,Consumer,United States,2025-09-12
+CUST-0013,Customer 0013,Enterprise,Netherlands,2024-02-15
+CUST-0014,Customer 0014,Consumer,United Kingdom,2026-04-24
+CUST-0015,Customer 0015,SMB,United States,2025-12-16
+CUST-0016,Customer 0016,Consumer,Singapore,2025-09-01
+CUST-0017,Customer 0017,Consumer,United States,2025-07-17
+CUST-0018,Customer 0018,Consumer,United States,2024-09-02
+CUST-0019,Customer 0019,SMB,Netherlands,2025-01-14
+CUST-0020,Customer 0020,Consumer,Japan,2024-05-22
+CUST-0021,Customer 0021,Consumer,Netherlands,2025-06-01
+CUST-0022,Customer 0022,Consumer,United Kingdom,2024-10-27
+CUST-0023,Customer 0023,Consumer,United States,2026-05-27
+CUST-0024,Customer 0024,Consumer,United Kingdom,2024-12-21
+CUST-0025,Customer 0025,SMB,United Kingdom,2023-09-05
+CUST-0026,Customer 0026,Enterprise,Singapore,2026-05-19
+CUST-0027,Customer 0027,Enterprise,Netherlands,2025-01-17
+CUST-0028,Customer 0028,Consumer,Singapore,2024-08-06
+CUST-0029,Customer 0029,Enterprise,France,2023-09-01
+CUST-0030,Customer 0030,Enterprise,Japan,2025-02-08
+CUST-0031,Customer 0031,Consumer,Germany,2023-08-15
+CUST-0032,Customer 0032,SMB,Australia,2025-06-06
+CUST-0033,Customer 0033,Consumer,Canada,2024-10-10
+CUST-0034,Customer 0034,SMB,Canada,2023-09-10
+CUST-0035,Customer 0035,Consumer,United Kingdom,2024-04-11
+CUST-0036,Customer 0036,SMB,Japan,2025-06-17
+CUST-0037,Customer 0037,SMB,Netherlands,2024-11-05
+CUST-0038,Customer 0038,SMB,Canada,2024-12-04
+CUST-0039,Customer 0039,SMB,Australia,2024-09-23
+CUST-0040,Customer 0040,SMB,Netherlands,2023-09-02
+CUST-0041,Customer 0041,SMB,Japan,2026-01-22
+CUST-0042,Customer 0042,Enterprise,Australia,2024-08-27
+CUST-0043,Customer 0043,Consumer,Canada,2025-04-10
+CUST-0044,Customer 0044,SMB,United States,2026-04-11
+CUST-0045,Customer 0045,SMB,Germany,2023-12-25
+CUST-0046,Customer 0046,Consumer,Australia,2025-06-11
+CUST-0047,Customer 0047,SMB,France,2024-04-17
+CUST-0048,Customer 0048,Consumer,Australia,2026-07-03
+CUST-0049,Customer 0049,SMB,Canada,2025-04-22
+CUST-0050,Customer 0050,Enterprise,Australia,2023-12-06
+CUST-0051,Customer 0051,Enterprise,United States,2023-12-23
+CUST-0052,Customer 0052,Consumer,United Kingdom,2024-01-20
+CUST-0053,Customer 0053,Consumer,Australia,2024-02-22
+CUST-0054,Customer 0054,Consumer,Singapore,2025-08-23
+CUST-0055,Customer 0055,Consumer,France,2025-01-30
+CUST-0056,Customer 0056,SMB,Singapore,2023-08-12
+CUST-0057,Customer 0057,Enterprise,Canada,2024-01-26
+CUST-0058,Customer 0058,SMB,Netherlands,2025-01-04
+CUST-0059,Customer 0059,SMB,Japan,2025-10-04
+CUST-0060,Customer 0060,Enterprise,Netherlands,2025-05-02
+CUST-0061,Customer 0061,SMB,United Kingdom,2023-12-03
+CUST-0062,Customer 0062,Consumer,Canada,2024-05-08
+CUST-0063,Customer 0063,Consumer,Australia,2026-06-04
+CUST-0064,Customer 0064,Enterprise,Singapore,2023-11-11
+CUST-0065,Customer 0065,Consumer,United Kingdom,2024-05-07
+CUST-0066,Customer 0066,SMB,Netherlands,2023-10-19
+CUST-0067,Customer 0067,SMB,France,2026-05-16
+CUST-0068,Customer 0068,Consumer,Australia,2024-04-07
+CUST-0069,Customer 0069,Enterprise,Netherlands,2023-07-17
+CUST-0070,Customer 0070,Consumer,Germany,2026-01-24
+CUST-0071,Customer 0071,Enterprise,Canada,2025-07-07
+CUST-0072,Customer 0072,SMB,United Kingdom,2025-05-07
+CUST-0073,Customer 0073,Consumer,France,2024-12-22
+CUST-0074,Customer 0074,SMB,United Kingdom,2026-01-28
+CUST-0075,Customer 0075,Consumer,Australia,2026-03-30
+CUST-0076,Customer 0076,Consumer,Netherlands,2026-02-24
+CUST-0077,Customer 0077,Consumer,Japan,2026-05-12
+CUST-0078,Customer 0078,SMB,United States,2025-09-05
+CUST-0079,Customer 0079,SMB,Germany,2025-04-24
+CUST-0080,Customer 0080,Consumer,United Kingdom,2025-08-05
+CUST-0081,Customer 0081,Consumer,Australia,2025-11-22
+CUST-0082,Customer 0082,Consumer,Canada,2025-12-05
+CUST-0083,Customer 0083,Consumer,France,2024-04-23
+CUST-0084,Customer 0084,Enterprise,United States,2025-03-04
+CUST-0085,Customer 0085,SMB,Germany,2026-04-21
+CUST-0086,Customer 0086,Consumer,United Kingdom,2026-02-23
+CUST-0087,Customer 0087,Consumer,Germany,2024-03-06
+CUST-0088,Customer 0088,Consumer,Canada,2024-07-03
+CUST-0089,Customer 0089,SMB,Netherlands,2024-02-04
+CUST-0090,Customer 0090,Consumer,Australia,2025-01-07
+CUST-0091,Customer 0091,SMB,Singapore,2023-12-05
+CUST-0092,Customer 0092,SMB,Australia,2025-01-11
+CUST-0093,Customer 0093,Consumer,United States,2024-12-20
+CUST-0094,Customer 0094,SMB,Canada,2024-05-29
+CUST-0095,Customer 0095,SMB,United Kingdom,2025-07-07
+CUST-0096,Customer 0096,SMB,United Kingdom,2024-08-16
+CUST-0097,Customer 0097,Consumer,Australia,2024-12-26
+CUST-0098,Customer 0098,SMB,Japan,2026-01-20
+CUST-0099,Customer 0099,Consumer,France,2025-03-09
+CUST-0100,Customer 0100,SMB,Australia,2023-10-13
+CUST-0101,Customer 0101,SMB,United States,2024-11-19
+CUST-0102,Customer 0102,Consumer,Japan,2024-10-25
+CUST-0103,Customer 0103,SMB,France,2023-07-23
+CUST-0104,Customer 0104,SMB,Australia,2024-09-05
+CUST-0105,Customer 0105,SMB,United Kingdom,2024-10-25
+CUST-0106,Customer 0106,Enterprise,United States,2024-10-06
+CUST-0107,Customer 0107,SMB,Australia,2025-06-30
+CUST-0108,Customer 0108,Consumer,Singapore,2024-12-25
+CUST-0109,Customer 0109,Consumer,Australia,2024-12-12
+CUST-0110,Customer 0110,SMB,Canada,2025-04-05
+CUST-0111,Customer 0111,Enterprise,Germany,2023-07-17
+CUST-0112,Customer 0112,Consumer,United States,2024-11-23
+CUST-0113,Customer 0113,Consumer,Canada,2025-12-16
+CUST-0114,Customer 0114,SMB,Singapore,2023-11-26
+CUST-0115,Customer 0115,SMB,Netherlands,2026-03-31
+CUST-0116,Customer 0116,SMB,Germany,2026-03-03
+CUST-0117,Customer 0117,Enterprise,United States,2025-09-07
+CUST-0118,Customer 0118,Consumer,Singapore,2026-01-21
+CUST-0119,Customer 0119,Consumer,Canada,2025-04-08
+CUST-0120,Customer 0120,SMB,France,2024-01-20
+CUST-0121,Customer 0121,Consumer,Singapore,2024-10-27
+CUST-0122,Customer 0122,Consumer,United States,2025-05-15
+CUST-0123,Customer 0123,SMB,Germany,2025-08-27
+CUST-0124,Customer 0124,Enterprise,Japan,2025-08-28
+CUST-0125,Customer 0125,Enterprise,France,2024-11-25
+CUST-0126,Customer 0126,Enterprise,United Kingdom,2023-12-28
+CUST-0127,Customer 0127,SMB,Canada,2025-06-04
+CUST-0128,Customer 0128,Consumer,Japan,2025-09-12
+CUST-0129,Customer 0129,SMB,United States,2026-03-14
+CUST-0130,Customer 0130,Enterprise,United Kingdom,2024-01-27
+CUST-0131,Customer 0131,Consumer,Singapore,2024-04-11
+CUST-0132,Customer 0132,SMB,Australia,2023-10-07
+CUST-0133,Customer 0133,Consumer,Japan,2024-02-11
+CUST-0134,Customer 0134,Enterprise,Singapore,2026-05-23
+CUST-0135,Customer 0135,Consumer,Australia,2026-06-02
+CUST-0136,Customer 0136,Consumer,Singapore,2026-04-23
+CUST-0137,Customer 0137,Consumer,Canada,2023-08-17
+CUST-0138,Customer 0138,Consumer,Netherlands,2024-02-03
+CUST-0139,Customer 0139,SMB,Germany,2023-11-25
+CUST-0140,Customer 0140,Consumer,United Kingdom,2025-12-12
+CUST-0141,Customer 0141,SMB,France,2023-10-04
+CUST-0142,Customer 0142,Enterprise,Germany,2023-12-26
+CUST-0143,Customer 0143,Consumer,United Kingdom,2025-11-19
+CUST-0144,Customer 0144,SMB,Germany,2023-12-11
+CUST-0145,Customer 0145,Consumer,Canada,2023-09-28
+CUST-0146,Customer 0146,Consumer,United States,2025-01-14
+CUST-0147,Customer 0147,Enterprise,France,2023-10-26
+CUST-0148,Customer 0148,Consumer,Australia,2025-03-11
+CUST-0149,Customer 0149,Enterprise,Germany,2024-03-31
+CUST-0150,Customer 0150,Consumer,Canada,2025-11-16
